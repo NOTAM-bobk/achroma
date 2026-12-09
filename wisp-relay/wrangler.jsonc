@@ -1,0 +1,21 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "achroma-wisp",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+
+  // The relay answers at wisp.<domain>, a sibling of the site itself. The
+  // browser already loaded the page from the same registrable domain, so a
+  // network that blocks the public relay's name still resolves this one.
+  //
+  // Set the route to the domain you deploy to. It needs its zone in the same
+  // Cloudflare account, and the site itself can stay on Pages or Vercel:
+  //   { "pattern": "wisp.example.com", "custom_domain": true }
+  "routes": [],
+
+  // The public relay this one forwards to. Only Cloudflare dials it; the
+  // browser only ever sees wss://wisp.<domain>/.
+  "vars": {
+    "WISP_UPSTREAM": "https://anura.pro/"
+  }
+}

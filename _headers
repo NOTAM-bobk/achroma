@@ -1,0 +1,20 @@
+/app.svg
+  Cache-Control: no-cache
+
+/index.html
+  Cache-Control: no-cache
+
+/achroma.js
+  Cache-Control: no-cache
+
+/ldsw.js
+  Cache-Control: no-cache
+
+/agent.js
+  Cache-Control: no-cache
+
+/engine/runtime.wasm
+  Content-Type: application/wasm
+
+/engine/runtime.js
+  Cache-Control: public, max-age=3600
