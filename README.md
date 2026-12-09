@@ -2,8 +2,8 @@
 
 A working copy of the public ACHROMA browser bundle,
 [achroma-ubg/svg](https://github.com/achroma-ubg/svg). The app code is theirs,
-unchanged except for the two patches below. It runs from this repo alone, with
-no jsDelivr and no ACHROMA account server.
+unchanged except for the two patches below. Its engine is local and its proxy
+relay is public, so it does not depend on ACHROMA's CDN to load.
 
 ## What works
 
