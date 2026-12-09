@@ -60,7 +60,7 @@ node serve.js        # http://localhost:3000
 ```
 
 Any static host works. On Cloudflare Pages or Vercel, use the repo root as the
-output directory and no build command. The site is about 62 MB because it
+output directory and no build command. The site is about 55 MB because it
 includes the backgrounds and the engine.
 
 ## Files
