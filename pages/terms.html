@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(function(){if(window['__achromaApiShim'])return;window['__achromaApiShim']=!![];(function(){var r=location['hostname'],s=[],t,u=null;if(window['__ACHROMA_BASE__']){try{u=new URL(window['__ACHROMA_BASE__']);}catch(z){return;}t=u['hostname'];}else if(r['slice'](-0xf)==='.translate.goog'){new URLSearchParams(location['search'])['forEach'](function(A,B){if(B['indexOf']('_x_tr_')===0x0)s['push']([B,A]);});if(!s['length'])s=[['_x_tr_sl','auto'],['_x_tr_tl','en'],['_x_tr_hl','en']];t=r['slice'](0x0,-0xf)['split']('--')['map'](function(A){return A['split']('-')['join']('.');})['join']('-');}else return;function v(A){if(typeof A!=='string'&&!(A instanceof URL))return A;var B;try{B=new URL(String(A),document['baseURI']);}catch(C){return A;}if(u){if(B['host']!==location['host'])return A;B['protocol']=u['protocol'];B['hostname']=u['hostname'];B['port']=u['port'];return B['href'];}if(B['hostname']!==r&&B['hostname']!==t)return A;if(B['pathname']['slice'](-0x5)!=='.html'&&B['pathname']['slice'](-0x1)!=='/')return A;if(B['hostname']===t){B['protocol']=location['protocol'];B['host']=location['host'];}s['forEach'](function(D){if(!B['searchParams']['has'](D[0x0]))B['searchParams']['set'](D[0x0],D[0x1]);});return B['href'];}function w(A,B){var C=A&&Object['getOwnPropertyDescriptor'](A,B);if(!C||!C['set'])return;Object['defineProperty'](A,B,{'configurable':!![],'enumerable':C['enumerable'],'get':C['get'],'set':function(D){C['set']['call'](this,v(D));}});}w(window['HTMLIFrameElement']&&HTMLIFrameElement['prototype'],'src');w(window['HTMLLinkElement']&&HTMLLinkElement['prototype'],'href');w(window['HTMLAnchorElement']&&HTMLAnchorElement['prototype'],'href');var x=Element['prototype']['setAttribute'];Element['prototype']['setAttribute']=function(A,B){var C=String(A)['toLowerCase'](),D=this['tagName'];if(C==='src'&&D==='IFRAME'||C==='href'&&(D==='LINK'||D==='A'))B=v(B);return x['call'](this,A,B);};var y=window['fetch'];if(y)window['fetch']=function(A,B){if(typeof A==='string'||A instanceof URL)A=v(A);return y['call'](this,A,B);};window['__achromaTranslate']={'host':r,'real':t,'tr':s,'base':u&&u['href']};window['__achromaBrowseHosts']=['https://cdn.jsdelivr.net/gh/achroma-ubg/svg@latest/index.svg','https://blue-flower-093ff020f.8.azurestaticapps.net/app.html','https://black-sky-082927e0f.3.azurestaticapps.net/app.html','https://lrqakfyhovf5.objectstorage.uk-london-1.oci.customer-oci.com/n/lrqakfyhovf5/b/learn-maths-7k2/o/app.html','https://objectstorage.uk-london-1.oraclecloud.com/n/lrqakfyhovf5/b/learn-maths-7k2/o/app.html'];}());var a=['https://api.oberonquarries.com','https://api.chanka.com','https://api.oportuna.cl','https://api.nondestructivetesting.ca','https://api.fizicamedicala.ro','https://api.centrodiagnosticogenetico.com','https://api.kje.us','https://api.robot-agachado.com','https://api.bldpa.com','https://api.techstep2.com','https://api.xyloraeducation.org','https://api.ryanjlowe.us','https://api.gz-associates.com','https://api.keybusinessconnection.com','https://api.alora-one.com','https://api.penetis.com','https://api.spf50krem.com','https://api.tuplantaforma.com','https://api.fotograflar.com','https://api.shor.ch','https://api.tenspot.net','https://api.rymconstrucciones.cl','https://api.bsfa.info','https://api.jurematoz.com','https://api.whatastupididea.com','https://api.alcrb.ru','https://api.shredstreet.com','https://api.garnier-audebourg.org','https://api.fysiomotion.se','https://api.sexualidadesrosario.com.ar','https://api.vaizer.cl','https://ach-api.duckdns.org','https://classwork90.duckdns.org','https://mathclass10.duckdns.org','https://notesbox17.duckdns.org','https://studyhall42.duckdns.org','https://mathstudies.gcorecdn.com','https://d3830kezgbmpki.cloudfront.net','https://d309zhak1ulf.cloudfront.net','https://d3j0d35yiktvmz.cloudfront.net','https://bikesense.org'];var b=(function(){try{var r=localStorage['getItem']('achroma-portable-api');if(r&&a['indexOf'](r)>=0x0)return r;}catch(s){}return a[0x0];}());var c=Promise['resolve'](window['__achromaGate'])['then'](function(r){if(r)b=r;},function(){});window['__ACHROMA_TRANSPORT__']=function(){return c['then'](function(){return b['replace'](/^http/,'ws')+'/'+['wi','sp']['join']('')+'/';});};var d=/^\/(api|astra|cloud|cloud-covers|games\/v1|vm|ovm)(\/|\?|$)/;function e(r){if(typeof r!=='string'&&!(r instanceof URL))return r;var t=String(r);if(t['indexOf'](location['origin']+'/')===0x0)t=t['slice'](location['origin']['length']);return d['test'](t)?b+t:r;}window['__achromaFixUrl']=function(r){return String(e(r));};var f=[['X-Achroma-Session','achroma-portable-session'],['X-Achroma-Uid','achroma-portable-uid']];function g(r){try{return localStorage['getItem'](r);}catch(s){return null;}}function h(r,s){try{if(s)localStorage['setItem'](r,s);else localStorage['removeItem'](r);}catch(t){}}function i(r){r('X-Achroma-Portable','1');f['forEach'](function(s){var t=g(s[0x1]);if(t)r(s[0x0],t);});}function j(r){f['forEach'](function(s){var t=r(s[0x0]);if(t!==null&&t!==undefined)h(s[0x1],t);});}var k=window['fetch'];window['fetch']=function(r,s){var t=r instanceof Request?r['url']:r;if(e(t)===t)return k['call'](this,r,s);var u=this;return c['then'](function(){return l['call'](u,r,s,t);});};function l(r,s,t){var u=e(t);var v=new Headers(s&&s['headers']||(r instanceof Request?r['headers']:undefined));i(function(y,z){v['set'](y,z);});var w=Object['assign']({},s,{'credentials':'omit','headers':v});var x=r instanceof Request?new Request(u,r):u;return k['call'](this,x,w)['then'](function(y){j(function(z){return y['headers']['get'](z);});return y;});}var m=XMLHttpRequest['prototype']['open'];XMLHttpRequest['prototype']['open']=function(r,s){var t=e(s);var u=Array['prototype']['slice']['call'](arguments);if(t===s)return m['apply'](this,u);u[0x1]=t;var v=m['apply'](this,u);var w=this;i(function(x,y){w['setRequestHeader'](x,y);});w['addEventListener']('readystatechange',function(){if(w['readyState']===0x2)j(function(x){return w['getResponseHeader'](x);});});return v;};if(navigator['sendBeacon']){var n=navigator['sendBeacon']['bind'](navigator);navigator['sendBeacon']=function(r,s){return n(e(r),s);};}if(window['EventSource']){var o=window['EventSource'];window['EventSource']=function(r,s){return new o(e(r),s);};window['EventSource']['prototype']=o['prototype'];}[HTMLImageElement,HTMLIFrameElement,HTMLMediaElement,HTMLSourceElement]['forEach'](function(r){var s=Object['getOwnPropertyDescriptor'](r['prototype'],'src');if(!s||!s['set'])return;Object['defineProperty'](r['prototype'],'src',{'configurable':!![],'enumerable':s['enumerable'],'get':s['get'],'set':function(t){s['set']['call'](this,e(t));}});});var p=Element['prototype']['setAttribute'];Element['prototype']['setAttribute']=function(r,s){if(String(r)['toLowerCase']()==='src')s=e(s);return p['call'](this,r,s);};function q(r){if(r['nodeType']!==0x1)return;var s=r['matches']('[src]')?[r]:[];s['push']['apply'](s,r['querySelectorAll']('[src]'));s['forEach'](function(t){var u=t['getAttribute']('src');var v=e(u);if(v!==u)p['call'](t,'src',v);});}new MutationObserver(function(r){r['forEach'](function(s){s['addedNodes']['forEach'](q);});})['observe'](document['documentElement'],{'childList':!![],'subtree':!![]});}());</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" crossorigin href="../assets/legal-CTu7pCLx.css">
+</head>
+<body>
+  <main class="legal-page">
+    <article class="legal-card">
+      <h1>Terms of Service</h1>
+      <p class="legal-updated">Last updated September 27, 2026</p>
+
+      <p>These Terms of Service ("Terms") govern your use of achroma, including its website and all of its features (the "Service"). By using the Service, you agree to these Terms. If you do not agree, do not use the Service.</p>
+
+      <h2>1. The Service</h2>
+      <p>achroma is a free, non-commercial service. Features may be added, changed or removed at any time, and the Service may be unavailable from time to time. Some features depend on third-party websites and providers that we do not control.</p>
+
+      <h2>2. Acceptable use</h2>
+      <p>You agree to use the Service only in compliance with all laws, regulations and policies that apply to you. You agree not to:</p>
+      <ul>
+        <li>use the Service for any unlawful, harmful, fraudulent or abusive purpose;</li>
+        <li>harass, threaten or impersonate others, or post content that is illegal, hateful or infringes anyone's rights;</li>
+        <li>upload or distribute malware, spam or other harmful material;</li>
+        <li>interfere with, overload, probe or attempt to gain unauthorized access to the Service or any other system;</li>
+        <li>circumvent the Service's own limits, bans or security measures.</li>
+      </ul>
+      <p>We may restrict, suspend or terminate access to the Service or any account, at any time and for any reason, without notice.</p>
+
+      <h2>3. Accounts and content you submit</h2>
+      <p>You are responsible for keeping your account credentials secure and for all activity under your account. You are solely responsible for content you post in Chat, enter into the AI feature, or otherwise submit. We may remove any content at our discretion.</p>
+
+      <h2>4. Third-party content and services</h2>
+      <p>The Service provides access to websites, games, media, AI-generated responses and other content provided by third parties. We do not own, control, endorse or verify that content, and we are not responsible for it, for its availability, or for your dealings with any third party. AI-generated responses may be inaccurate and should not be relied on. Links generated by the Service may stop working or expire.</p>
+
+      <h2>5. Disclaimer of warranties</h2>
+      <p class="legal-caps">The Service is provided "as is" and "as available", without warranties of any kind, whether express or implied, including any warranties of merchantability, fitness for a particular purpose, non-infringement, accuracy, availability or security. You use the Service at your own risk.</p>
+
+      <h2>6. Limitation of liability</h2>
+      <p class="legal-caps">To the fullest extent permitted by law, achroma and its operators and contributors will not be liable for any direct, indirect, incidental, special, consequential or punitive damages, or for any loss of data, access, reputation or opportunity, arising out of or related to your use of, or inability to use, the Service or any third-party content accessed through it, even if advised of the possibility of such damages.</p>
+
+      <h2>7. Indemnity</h2>
+      <p>You agree to indemnify and hold harmless achroma and its operators and contributors from any claims, losses or expenses arising from your use of the Service or your violation of these Terms.</p>
+
+      <h2>8. Changes</h2>
+      <p>We may update these Terms at any time. The date at the top shows when they were last changed. Continuing to use the Service after a change means you accept the updated Terms.</p>
+
+      <h2>9. Contact</h2>
+      <p>Questions about these Terms can be sent to <a href="mailto:me@achromaon.top">me@achromaon.top</a>.</p>
+
+      <p class="legal-links"><a href="privacy.html">Privacy Policy</a></p>
+    </article>
+  </main>
+</body>
+</html>
