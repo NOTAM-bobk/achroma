@@ -2,8 +2,8 @@
 
 A working copy of the public ACHROMA browser bundle,
 [achroma-ubg/svg](https://github.com/achroma-ubg/svg). The app code is theirs,
-unchanged except for the two patches below. Its engine is local and its proxy
-relay is public, so it does not depend on ACHROMA's CDN to load.
+changed only by the patches below. Its engine is local, its proxy relay is
+public, and it has no ads or decoys, so it does not depend on ACHROMA's CDN.
 
 ## What works
 
@@ -12,7 +12,7 @@ relay is public, so it does not depend on ACHROMA's CDN to load.
 - Browsing through the proxy. In the test, `example.com` and `wikipedia.org`
   loaded with images and style, and the tab titles updated.
 
-## The two patches
+## The patches
 
 1. **Engine vendored.** `achroma.js` loaded its proxy engine from
    `cdn.jsdelivr.net/gh/achroma-ubg/engine@latest/`. The patch points it at
@@ -38,6 +38,16 @@ relay is public, so it does not depend on ACHROMA's CDN to load.
    ```
 
    Then open `https://your-site/?relay=https://wisp.your-domain`.
+
+3. **Their ad and tracking scripts removed.** The bundle injected an obfuscated
+   ad script into `app.svg`. It loaded `acscdn.com` ads and opened ad pages. It
+   is gone, with the Google Tag Manager and Google Analytics tags in `app.svg`
+   and `index.svg`, and the ad-network verification tags in `index.svg`.
+
+4. **The Khan Academy decoy removed.** The bundle could cover the app with a
+   copy of the Khan Academy home page (`k.html`) when the window lost focus.
+   The setting "Khan Academy when unfocused" is gone, the decoy can no longer
+   show, and `k.html` is now a neutral page.
 
 ## What still needs their servers
 
@@ -66,7 +76,7 @@ includes the backgrounds and the engine.
 ## Files
 
 - `app.svg`, `achroma.js`, `pages/`, `assets/`, `bg/`: the bundle, from
-  `achroma-ubg/svg`.
+  `achroma-ubg/svg`, with the patches above.
 - `engine/`: the proxy engine, from `achroma-ubg/engine`.
 - `script/`: fonts and icons helper, from `achroma-ubg/script`.
 - `wisp-relay/`: a small Cloudflare Worker that serves a Wisp relay at

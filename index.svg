@@ -8,7 +8,7 @@
   Object.defineProperty(document, 'documentElement', { get: function () { return root; }, configurable: true });
   document.createElement = function (tagName, options) { return createElementNS(XHTML_NS, tagName, options); };
   // document.open() would drop the loader's window/document listeners (its
-  // gtag's included); replacing the root doesn't, so track them to drop at
+  // listeners included); replacing the root doesn't, so track them to drop at
   // the swap.
   var addEventListener = EventTarget.prototype.addEventListener, added = [];
   EventTarget.prototype.addEventListener = function (type, fn, opts) {
@@ -20,14 +20,8 @@
     added.forEach(function (a) { a[0].removeEventListener(a[1], a[2], a[3]); });
   };
 })();
-]]></script><script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-LP4D7PRDTK"></script><script><![CDATA[
-window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LP4D7PRDTK',{send_page_view:false});gtag('event','page_view',{event_callback:function(){window.__achromaPV=1;}});
 ]]></script>
     <meta charset="UTF-8"/>
-    <meta name="monetag" content="65614b721c9b2016106bababb5b67380"/>
-    <meta name="6a97888e-site-verification" content="d4d63889855151a29101653f2481e3fd"/>
-    <meta name="clckd" content="45dd952f697e3f566ecbe538b30c2408"/>
-    <meta name="purpleads-verification" content="6e859eefaa7f7b10b0e1f2c5"/>
     <meta name="referrer" content="no-referrer-when-downgrade"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>ACH Unified School District | Official Website</title>
