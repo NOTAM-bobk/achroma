@@ -17,9 +17,10 @@ public, and it has no ads or decoys, so it does not depend on ACHROMA's CDN.
 1. **Engine vendored.** `achroma.js` loaded its proxy engine from
    `cdn.jsdelivr.net/gh/achroma-ubg/engine@latest/`. The patch points it at
    `engine/` in this repo, copied from
-   [achroma-ubg/engine](https://github.com/achroma-ubg/engine). The UI font and
-   icon helpers are copied from [achroma-ubg/script](https://github.com/achroma-ubg/script)
-   to `script/`.
+   [achroma-ubg/engine](https://github.com/achroma-ubg/engine). The icon set,
+   proxy runtime, WASM and transport are local too, so a network that blocks
+   the CDN still starts the app and browses. The UI font helper is copied from
+   [achroma-ubg/script](https://github.com/achroma-ubg/script) to `script/`.
 
 2. **Relay pointed outside their servers, with failover.** The app builds its
    relay address as `api-host/wisp/`. Its API hosts are ACHROMA's servers. The
