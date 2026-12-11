@@ -21,15 +21,27 @@ public, and it has no ads or decoys, so it does not depend on ACHROMA's CDN.
    icon helpers are copied from [achroma-ubg/script](https://github.com/achroma-ubg/script)
    to `script/`.
 
-2. **Relay pointed outside their servers.** The app builds its relay address as
-   `api-host/wisp/`. Its API hosts are ACHROMA's servers. The patch wraps
-   `WebSocket` in `app.svg` and sends that socket to an open Wisp relay,
-   `wss://anura.pro/wisp/` by default. To use your own, add `?relay=https://your-host`
-   to the address once, or set `localStorage["achroma-relay"]`.
+2. **Relay pointed outside their servers, with failover.** The app builds its
+   relay address as `api-host/wisp/`. Its API hosts are ACHROMA's servers. The
+   patch wraps `WebSocket` in `app.svg` and sends that socket to an open Wisp
+   relay. It tries these in order and uses the first that answers:
 
-   On a network that blocks `anura.pro`, deploy this repo's `wisp-relay/`
-   Worker to your own domain and use it as the relay. It answers at
-   `/wisp/`, so the same link works:
+   1. `?relay=https://your-host`, or `localStorage["achroma-relay"]`
+   2. the site's own `/wisp/` (see below)
+   3. the relay that worked last time
+   4. `anura.pro`, `wisp.mercurywork.shop`, `wisp.freewisp.org`
+
+   When a relay stops answering, the retry moves to the next one. `?relay=`
+   is saved, so the same address works after the first visit.
+
+   On Cloudflare Pages, `functions/wisp/[[path]].js` serves the relay on the
+   site's own domain. The page came from that domain, so a network that blocks
+   the public relay names still reaches it. No setup: deploy as usual. The
+   Function forwards to `anura.pro`; set `WISP_UPSTREAM` in the Pages project
+   to use another relay.
+
+   On Vercel or another static host, deploy this repo's `wisp-relay/` Worker to
+   your own domain and use it as the relay. It answers at `/wisp/`:
 
    ```bash
    cd wisp-relay
@@ -38,6 +50,9 @@ public, and it has no ads or decoys, so it does not depend on ACHROMA's CDN.
    ```
 
    Then open `https://your-site/?relay=https://wisp.your-domain`.
+
+   If every relay is blocked, the app shows a notice that says browsing is
+   blocked and how to point it at your own relay.
 
 3. **Their ad and tracking scripts removed.** The bundle injected an obfuscated
    ad script into `app.svg`. It loaded `acscdn.com` ads and opened ad pages. It
