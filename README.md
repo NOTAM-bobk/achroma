@@ -19,7 +19,9 @@ public, and it has no ads or decoys, so it does not depend on ACHROMA's CDN.
    `engine/` in this repo, copied from
    [achroma-ubg/engine](https://github.com/achroma-ubg/engine). The icon set,
    proxy runtime, WASM and transport are local too, so a network that blocks
-   the CDN still starts the app and browses. The UI font helper is copied from
+   the CDN still starts the app and browses. The service worker's heal fallback
+   is disabled: it replaced the page with a remote `bikesense.org` iframe when
+   the CDN did not answer. The UI font helper is copied from
    [achroma-ubg/script](https://github.com/achroma-ubg/script) to `script/`.
 
 2. **Relay pointed outside their servers, with failover.** The app builds its
