@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/movies/img/:path*",
+      "destination": "https://api.oberonquarries.com/api/movies/img/:path*"
+    }
+  ]
+}

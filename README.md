@@ -67,6 +67,12 @@ public, and it has no ads or decoys, so it does not depend on ACHROMA's CDN.
    The setting "Khan Academy when unfocused" is gone, the decoy can no longer
    show, and `k.html` is now a neutral page.
 
+5. **UI cleanup for this copy.** `app.svg` hides the "Sign in to sync" button
+   and the Music, Movies, AI, Chat, VMs, Linkgen and Shop shortcuts. The pages
+   still open from a link or the address bar. `vercel.json` rewrites
+   `/api/movies/img/*` to the working API host, so the Movies hero images load
+   on Vercel.
+
 ## What still needs their servers
 
 These features call ACHROMA's private API. This copy does not reimplement it,
